@@ -74,3 +74,5 @@ docker compose up --build -d # Docker run through lightweight Linux VM on Window
 # Conventions
 
 This repository follows the shared [EditorConfig conventions](docs/conventions/EDITORCONFIG.md). See the [live documentation](https://github.com/TheOpenSI/cosmic-docs/blob/main/docs/06-development/editorconfig.md) for the rules and editor setup.
+
+Commits follow the shared [Git commit conventions](docs/conventions/GIT.md).
