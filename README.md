@@ -5,40 +5,50 @@
 ### Linux/MacOS ###
 
 # Using HTTPS (recommended for most users)
-git clone https://github.com/TheOpenSI/CoSMIC_DB.git
-git clone https://github.com/TheOpenSI/CoSMIC.git
-git clone https://github.com/TheOpenSI/CoSMIC_UI.git
-git clone https://github.com/TheOpenSI/CoSMIC_Docker.git
+git clone https://github.com/TheOpenSI/cosmic-db.git
+git clone https://github.com/TheOpenSI/cosmic-core.git
+git clone https://github.com/TheOpenSI/cosmic-auth.git
+git clone https://github.com/TheOpenSI/cosmic-platform.git
+git clone https://github.com/TheOpenSI/cosmic-docs.git
+git clone https://github.com/TheOpenSI/cosmic-docker.git
 
 # Using SSH (recommended if you've SSH keys configured)
-git clone git@github.com:TheOpenSI/CoSMIC_DB.git
-git clone git@github.com:TheOpenSI/CoSMIC.git
-git clone git@github.com:TheOpenSI/CoSMIC_UI.git
-git clone git@github.com:TheOpenSI/CoSMIC_Docker.git
+git clone git@github.com:TheOpenSI/cosmic-db.git
+git clone git@github.com:TheOpenSI/cosmic-core.git
+git clone git@github.com:TheOpenSI/cosmic-auth.git
+git clone git@github.com:TheOpenSI/cosmic-platform.git
+git clone git@github.com:TheOpenSI/cosmic-docs.git
+git clone git@github.com:TheOpenSI/cosmic-docker.git
 ```
 
 ```ps1
 ### Windows ###
 
 # Using HTTPS (recommended for most users)
-git clone https://github.com/TheOpenSI/CoSMIC_DB.git
-git clone https://github.com/TheOpenSI/CoSMIC.git
-git clone https://github.com/TheOpenSI/CoSMIC_UI.git
-git clone https://github.com/TheOpenSI/CoSMIC_Docker.git
+git clone https://github.com/TheOpenSI/cosmic-db.git
+git clone https://github.com/TheOpenSI/cosmic-core.git
+git clone https://github.com/TheOpenSI/cosmic-auth.git
+git clone https://github.com/TheOpenSI/cosmic-platform.git
+git clone https://github.com/TheOpenSI/cosmic-docs.git
+git clone https://github.com/TheOpenSI/cosmic-docker.git
 
 
 # Using SSH (recommended if you've SSH keys configured)
-git clone git@github.com:TheOpenSI/CoSMIC_DB.git
-git clone git@github.com:TheOpenSI/CoSMIC.git
-git clone git@github.com:TheOpenSI/CoSMIC_UI.git
-git clone git@github.com:TheOpenSI/CoSMIC_Docker.git
+git clone git@github.com:TheOpenSI/cosmic-db.git
+git clone git@github.com:TheOpenSI/cosmic-core.git
+git clone git@github.com:TheOpenSI/cosmic-auth.git
+git clone git@github.com:TheOpenSI/cosmic-platform.git
+git clone git@github.com:TheOpenSI/cosmic-docs.git
+git clone git@github.com:TheOpenSI/cosmic-docker.git
 ```
 
 2. Follow setup instructions in each repo (except part that build the compose file):
 
-- [BE `README.md`](https://github.com/TheOpenSI/CoSMIC_DB/blob/main/README.md)
-- [CoSMIC `README.md`](https://github.com/TheOpenSI/CoSMIC/blob/main/README.md)
-- [FE `README.md`](https://github.com/TheOpenSI/CoSMIC_UI/blob/main/README.md)
+- [`cosmic-db` README.md](https://github.com/TheOpenSI/cosmic-db/blob/main/README.md)
+- [`cosmic-core` README.md](https://github.com/TheOpenSI/cosmic-core/blob/main/README.md)
+- [`cosmic-auth` README.md](https://github.com/TheOpenSI/cosmic-auth/blob/main/README.md)
+- [`cosmic-platform` README.md](https://github.com/TheOpenSI/cosmic-platform/blob/main/README.md)
+- [`cosmic-docs` README.md](https://github.com/TheOpenSI/cosmic-docs/blob/main/README.md)
 
 3. Spin up the unified compose file
 
@@ -59,3 +69,10 @@ docker compose up --build -d # Docker run through lightweight Linux VM on Window
 ```
 
 **The build process will take a while to fully up depending on your internet connection.**
+
+---
+# Conventions
+
+This repository follows the shared [EditorConfig conventions](docs/conventions/EDITORCONFIG.md). See the [live documentation](https://github.com/TheOpenSI/cosmic-docs/blob/main/docs/06-development/editorconfig.md) for the rules and editor setup.
+
+Commits follow the shared [Git commit conventions](docs/conventions/GIT.md).
