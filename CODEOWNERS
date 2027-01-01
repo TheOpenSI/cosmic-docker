@@ -1,0 +1,30 @@
+# This is a comment.
+# Each line is a file pattern followed by one or more owners.
+
+# These owners will be the default owners for everything in
+# the repo. Unless a later match takes precedence,
+# @FaceWithDark, @carlosclaiton, @marslanshaukat and @Adnan525 will
+# be requested for review when someone opens a pull request.
+* @FaceWithDark @carlosclaiton @marslanshaukat @Adnan525
+
+# Order is important; the last matching pattern takes the most
+# precedence. The rules below assign specific areas of the repository
+# to their owners.
+
+# In this example, @FaceWithDark and @carlosclaiton own any file in
+# the `/.github` directory in the root of the repository and any of its
+# subdirectories.
+/.github/ @FaceWithDark @carlosclaiton
+
+# In this example, @FaceWithDark and @carlosclaiton own any file in
+# the `/docs` directory in the root of the repository and any of its
+# subdirectories.
+/docs/ @FaceWithDark @carlosclaiton
+
+# In this example, @FaceWithDark owns any file in the `/bins`
+# directory in the root of the repository and any of its
+# subdirectories.
+/bins/ @FaceWithDark
+
+# In this example, @FaceWithDark owns the root `compose.yaml` file.
+/compose.yaml @FaceWithDark
